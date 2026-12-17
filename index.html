@@ -1,0 +1,415 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Loan Risk Prediction</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+
+        <div class="logo">
+            Loan Risk Prediction
+        </div>
+
+        <div class="nav-tag">
+            Machine Learning Based System
+        </div>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="badge">
+                CREDIT RISK ANALYSIS
+            </span>
+
+            <h1>
+                Loan Default Risk Prediction
+            </h1>
+
+            
+
+        </div>
+
+    </section>
+
+
+    <!-- Main Container -->
+    
+
+
+        <!-- Form Container -->
+        <div class="form-container">
+
+            <form id="loanForm">
+
+
+                <!-- Financial Information -->
+                <div class="section-title">
+
+                    <div class="section-icon">
+                        ₹
+                    </div>
+
+                    <div>
+                        <h2>Financial Information</h2>
+
+                        
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+                    <div class="input-group">
+
+                        <label for="income">
+                            Annual Income
+                        </label>
+
+                        <input
+                            type="number"
+                            id="income"
+                            placeholder="Example: 180000"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="credit">
+                            Credit Amount
+                        </label>
+
+                        <input
+                            type="number"
+                            id="credit"
+                            placeholder="Example: 500000"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="annuity">
+                            Annual Annuity
+                        </label>
+
+                        <input
+                            type="number"
+                            id="annuity"
+                            placeholder="Example: 25000"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="goods">
+                            Goods Price
+                        </label>
+
+                        <input
+                            type="number"
+                            id="goods"
+                            placeholder="Example: 450000"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="population">
+                            Region Population Relative
+                        </label>
+
+                        <input
+                            type="number"
+                            step="0.000001"
+                            id="population"
+                            placeholder="Example: 0.018801"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- Applicant Information -->
+                <div class="section-title">
+
+                    <div class="section-icon">
+                        👤
+                    </div>
+
+                    <div>
+                        <h2>Applicant Information</h2>
+
+                        <p>
+                            Enter demographic and external credit information
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+
+                    <div class="input-group">
+
+                        <label for="birth">
+                            Age (Days)
+                        </label>
+
+                        <input
+                            type="number"
+                            id="birth"
+                            placeholder="Example: -12000"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="employed">
+                            Employment Days
+                        </label>
+
+                        <input
+                            type="number"
+                            id="employed"
+                            placeholder="Example: -2500"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="registration">
+                            Registration Days
+                        </label>
+
+                        <input
+                            type="number"
+                            id="registration"
+                            placeholder="Example: -3000"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="idpublish">
+                            ID Publish Days
+                        </label>
+
+                        <input
+                            type="number"
+                            id="idpublish"
+                            placeholder="Example: -1500"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="carage">
+                            Own Car Age
+                        </label>
+
+                        <input
+                            type="number"
+                            id="carage"
+                            placeholder="Example: 5"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="children">
+                            Number of Children
+                        </label>
+
+                        <input
+                            type="number"
+                            id="children"
+                            placeholder="Example: 1"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="ext1">
+                            EXT SOURCE 1
+                        </label>
+
+                        <input
+                            type="number"
+                            step="0.000001"
+                            id="ext1"
+                            placeholder="Example: 0.45"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="ext2">
+                            EXT SOURCE 2
+                        </label>
+
+                        <input
+                            type="number"
+                            step="0.000001"
+                            id="ext2"
+                            placeholder="Example: 0.60"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="ext3">
+                            EXT SOURCE 3
+                        </label>
+
+                        <input
+                            type="number"
+                            step="0.000001"
+                            id="ext3"
+                            placeholder="Example: 0.50"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- Predict Button -->
+                <button
+                    type="submit"
+                    class="predict-btn"
+                    id="predictBtn"
+                >
+                    Predict Loan Risk
+                </button>
+
+            </form>
+
+
+            <!-- Prediction Result -->
+            <div class="result" id="result">
+
+                <div class="result-title">
+                    MACHINE LEARNING PREDICTION
+                </div>
+
+                <div
+                    class="result-status"
+                    id="resultStatus">
+                </div>
+
+                <div
+                    class="result-message"
+                    id="resultMessage">
+                </div>
+
+
+                <div class="probability-box">
+
+                    <div class="probability-label">
+
+                        <span>
+                            Default Probability
+                        </span>
+
+                        <span id="probability">
+                            0%
+                        </span>
+
+                    </div>
+
+                    <div class="progress">
+
+                        <div
+                            class="progress-bar"
+                            id="progressBar">
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <button
+                    class="again-btn"
+                    onclick="resetForm()"
+                >
+                    Check Another Applicant
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer -->
+    <footer>
+
+        © 2026 Loan Risk Management System |
+        Machine Learning Project
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
